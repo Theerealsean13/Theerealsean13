@@ -1,6 +1,7 @@
 # Hi, I'm Shaun!
 **Software Developer | React & UI/UX Enthusiast**
 
+I'm a software development student focused on building clean, high-performance web applications with modern, premium UI architectures.
 **Core & Frontend**
 
 ![HTML5](https://img.shields.io/badge/HTML5-95%25-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -17,13 +18,11 @@
 ![Node.js](https://img.shields.io/badge/Node.js-Learning-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![React.js](https://img.shields.io/badge/React-73%25-20232A?style=for-the-badge&logo=react&logoColor=#47AFFF)
 
-I'm a software development student focused on building clean, high-performance web applications with modern, premium UI architectures.
+
 
 ### Software Development Projects:
 * **[Dynamic React Calculator](https://github.com/Theerealsean13/React-Calculator):** A state-heavy application handling complex mathematical logic with a custom Liquid Glass aesthetic.
 * **[Live Weather App](https://github.com/Theerealsean13/Live-Weather-App):** A real-time weather dashboard integrated with external RESTful APIs.
 * **[Johannesburg Metrobus Prototype](https://github.com/Theerealsean13/Johannesburg-Metrobus-Project):** A backend PHP/MySQL ticketing and routing system.
 * **[Interactive Player Stats](https://github.com/Theerealsean13/Player-Stats-Card):** A dynamic vanilla JavaScript data visualization card.
-- <b>Johannesburg Metrobus-Project</b>
-https://github.com/Theerealsean13/Johannesburg-Metrobus-Project
 
